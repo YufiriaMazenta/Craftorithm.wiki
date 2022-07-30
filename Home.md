@@ -1,1 +1,1 @@
-Welcome to the OasisRecipe wiki!
+欢迎使用本插件！
