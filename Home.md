@@ -1,1 +1,1 @@
-欢迎使用本插件！
+# 此处是旧版本WIKI，新版1.0.0以上请查看https://yufiriamazenta.gitbook.io/craftorithm-wiki/
