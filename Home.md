@@ -1,1 +1,1 @@
-# 此处是旧版本WIKI，新版1.0.0以上请查看https://yufiriamazenta.gitbook.io/craftorithm-wiki/
+# 此处是旧版本WIKI，新版1.0.0以上请查看https://yufiriamazenta.github.io/Craftorithm-Docs/
